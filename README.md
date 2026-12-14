@@ -1,5 +1,7 @@
 # LinguaWeb Website
 
+**Live:** https://chel38.github.io/linguaweb-site/
+
 Статический сайт приложения LinguaWeb. Отдельная папка, без сборщика и зависимостей.
 
 ## Локальный запуск
@@ -39,4 +41,3 @@ node Website/scripts/build-legal.mjs
 ```bash
 python Website/scripts/generate_assets.py
 ```
-
